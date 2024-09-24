@@ -17,9 +17,9 @@ Submission:
     first_last_rest_consume.docx/pdf file containing images of performing 3 and 4 of the list. 
     first_last_rest_consume.zip file containing source code for 5. 
 
-![p]()
+![p](https://github.com/bell-kevin/cs3750restApiBasicConsumption/blob/main/1.png)
 
-![p]()
+![p](https://github.com/bell-kevin/cs3750restApiBasicConsumption/blob/main/2.png)
 
 
 --------------------------------------------------------------------------------------------------------------------------
