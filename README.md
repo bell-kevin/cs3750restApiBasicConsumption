@@ -1,6 +1,26 @@
 <a name="readme-top"></a>
 
-# 
+# Rest API Basics and Consumption
+
+In this in-class activity, we learn (1) the basics of REST API and (2) How we can consume REST API. This in-class activity is individual. 
+
+ 
+
+    Install Advanced REST client on your machine. 
+    Get an API KEY for Alpha Vantage API. 
+    Get GOOGL stock quote using Advanced REST Client. 
+    Use the API to get a stock quote for the code: AB123XY. 
+    Build a simple client (console, windows, or web client) that lets the user enter the stock code and displays the stock quote. 
+
+Submission:
+
+    first_last_rest_consume.docx/pdf file containing images of performing 3 and 4 of the list. 
+    first_last_rest_consume.zip file containing source code for 5. 
+
+![p]()
+
+![p]()
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
